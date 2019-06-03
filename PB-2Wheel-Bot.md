@@ -1,6 +1,6 @@
 
 
-## # Android app to control the PB 2 Wheel Bot
+##  Android app to control the PB 2 Wheel Bot
 		
 
 This is the android section of a 3 part activity to build a 2 wheel bot.<br>
